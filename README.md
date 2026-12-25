@@ -5,6 +5,10 @@
 ## 功能
 
 - **首页**：角色简介、档案、精选图、星笺、个人备注；**生日倒计时**（1 月 16 日当天特别横幅）
+- **完整人物志页** `dossier.html`
+  - 汇总公开可查的全部信息：基本档案、姓名与象征、性格全解、**家庭背景**、人际关系、**按时间顺序的成长经历**、兴趣日常、作品荣誉与评价
+  - 每条附来源编号（官方介绍 / Bangumi / VNDB / 萌娘百科 / NamuWiki / 玩家整理等），区分官方设定与考据
+  - 一键折叠 / 展开剧透段落；附已知口径分歧说明
 - **完整图集页** `gallery.html`
   - 官方立绘（PULLTOP / Bangumi）
   - 官方 CG（官网 Gallery 中沙夜出场的公开图）
@@ -39,6 +43,7 @@ npm start
 ```
 
 - 首页：http://localhost:3000/
+- 人物志：http://localhost:3000/dossier.html
 - 图集：http://localhost:3000/gallery.html
 - 星笺：http://localhost:3000/quotes.html
 - 陪伴：http://localhost:3000/companion.html
@@ -57,7 +62,7 @@ npm start
 ## 目录
 
 ```
-index.html / gallery.html / quotes.html / companion.html / affinity.html / float.html
+index.html / dossier.html / gallery.html / quotes.html / companion.html / affinity.html / float.html
 server.js                 本地静态服务 + AI 图扫描 API
 site.webmanifest          PWA 清单
 vercel.json               部署路由
@@ -83,8 +88,10 @@ src/
   progress.js             进度 JSON 导出 / 导入
   shared.js               星空 / 灯箱 / 导航共用
   styles.css
+  dossier-page.js         完整人物志页
   data/
     saya.js               角色档案
+    saya-dossier.js       完整人物志数据（含来源编号）
     gallery-archive.js    图集清单 + 首页精选
     ai-gallery.js         AI 图手动清单（可选）
     quotes.js / notes.js

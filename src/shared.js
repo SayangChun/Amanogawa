@@ -212,6 +212,7 @@ export function bindHeader(active = "home") {
 
 export function renderSiteHeader({ active = "home", base = "." } = {}) {
   const home = `${base}/index.html`;
+  const dossier = `${base}/dossier.html`;
   const gallery = `${base}/gallery.html`;
   const quotes = `${base}/quotes.html`;
   const companion = `${base}/companion.html`;
@@ -231,6 +232,7 @@ export function renderSiteHeader({ active = "home", base = "." } = {}) {
     <nav class="site-nav" aria-label="主导航">
       <a href="${home}#about" data-nav="about">关于</a>
       <a href="${home}#profile" data-nav="profile">档案</a>
+      <a href="${dossier}" data-nav="dossier" class="${active === "dossier" ? "is-current" : ""}">人物志</a>
       <a href="${gallery}" data-nav="gallery" class="${active === "gallery" ? "is-current" : ""}">图集</a>
       <a href="${quotes}" data-nav="quotes" class="${active === "quotes" ? "is-current" : ""}">星笺</a>
       <a href="${companion}" data-nav="companion" class="${active === "companion" ? "is-current" : ""}">陪伴</a>

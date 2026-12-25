@@ -3,6 +3,7 @@
   "outputDirectory": ".",
   "framework": null,
   "rewrites": [
+    { "source": "/dossier", "destination": "/dossier.html" },
     { "source": "/gallery", "destination": "/gallery.html" },
     { "source": "/quotes", "destination": "/quotes.html" },
     { "source": "/companion", "destination": "/companion.html" },

@@ -61,7 +61,8 @@ const renderHero = () => `
       <p class="hero-lede">${esc(saya.subtitle)}</p>
       ${renderBirthdayHome()}
       <div class="hero-actions">
-        <a class="btn btn-primary" href="./gallery.html">进入完整图集</a>
+        <a class="btn btn-primary" href="./dossier.html">完整人物志</a>
+        <a class="btn btn-ghost" href="./gallery.html">进入完整图集</a>
         <a class="btn btn-ghost" href="./companion.html">去陪伴</a>
         <a class="btn btn-ghost" href="./affinity.html">好感</a>
         <a class="btn btn-ghost" href="#profile">查看档案</a>
@@ -121,6 +122,9 @@ const renderAbout = () => `
           )
           .join("")}
       </div>
+    </div>
+    <div class="gallery-more">
+      <a class="btn btn-primary" href="./dossier.html">查看完整人物志 · 性格 / 家庭背景 / 成长经历</a>
     </div>
   </section>
 `;

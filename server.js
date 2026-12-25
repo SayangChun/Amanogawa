@@ -27,6 +27,7 @@ const mimeTypes = new Map([
 ]);
 
 const REWRITES = [
+  { source: "/dossier", destination: "/dossier.html" },
   { source: "/gallery", destination: "/gallery.html" },
   { source: "/quotes", destination: "/quotes.html" },
   { source: "/companion", destination: "/companion.html" },
